@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T00:01:18.520Z",
+  "generatedAt": "2026-11-29T00:01:21.311Z",
   "collections": {
     "budget": {
       "accounts": {
@@ -1273,8 +1273,8 @@
       },
       {
         "id": "2661ae02-c12e-4e6a-9dce-21062149dedb",
-        "title": "Christmas Sight-Singing",
-        "description": "Join us for our Final Meeting of the semester: Christmas Sight-Singing!!\n\nSight-sing classic Christmas Carols and popular Christmas tunes!!",
+        "title": "Gingerbread Building and Coffee House",
+        "description": "Join us for our Final Meeting of the semester: Gingerbread Building and Coffee House!!\nGet into the Christmas spirit by building gingerbread houses with friends and singing classic Christmas songs",
         "location": "Wilson Hall, Room 107",
         "start": "2026-12-04T20:00:00.000Z",
         "end": "2026-12-04T21:00:00.000Z",
@@ -1288,7 +1288,8 @@
         "checkinOpensAt": "",
         "checkinClosesAt": "",
         "volunteerType": "",
-        "slotCapacity": 3
+        "slotCapacity": 3,
+        "pointsApprovedBySecretary": true
       },
       {
         "id": "a4fcfe14-8ca1-46ad-aad0-5fd048adc596",
@@ -1595,7 +1596,7 @@
         "checkinOpensAt": "",
         "checkinClosesAt": "",
         "volunteerType": "bake_sale",
-        "slotCapacity": 4,
+        "slotCapacity": 6,
         "fullDayCapacity": null,
         "slotMode": "",
         "slotDurationMinutes": null,
@@ -3696,8 +3697,8 @@
         "email": "sheinh29@rowan.edu",
         "role": "member",
         "hasAccount": true,
-        "salt": "b08b1219038958ec77b09f9ec130d094",
-        "hash": "1d1c17885647fc3a138da5f6be7332f19bd3241039ee7dfe2fae2d7882aabdccf825c7ac6222b2fd9f3eee2c9c618b17744aad6fad4387dc27dfabf056b3df0c",
+        "salt": "28357b4b695548518de6b88b5bc361fd",
+        "hash": "182651efb30c74c3b21b3ecda99d7f5d49bc14d0ee0a7c2fb3dcc6e4826f64c4ad372ec7ee5d9b79fa9c17873f6d5f80a0b186dbf72de725087788f5dfb13d44",
         "active": true,
         "joinedAt": "2026-09-09T20:13:17.715Z"
       },
@@ -7438,11 +7439,11 @@
         "eventId": "5e3f5580-1325-480d-a8f7-06012de00e63",
         "eventTitle": "Fall Crafts Day",
         "amount": 100,
-        "status": "pending",
+        "status": "approved",
         "reason": "",
         "requestedAt": "2026-11-20T19:58:16.161Z",
-        "decidedAt": null,
-        "decidedBy": null
+        "decidedAt": "2026-11-22T20:41:00.218Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
       },
       {
         "id": "6ac5ca15-8fb6-4bb7-8c14-18b44857f085",
@@ -7453,11 +7454,11 @@
         "eventId": "5e3f5580-1325-480d-a8f7-06012de00e63",
         "eventTitle": "Fall Crafts Day",
         "amount": 100,
-        "status": "pending",
+        "status": "approved",
         "reason": "",
         "requestedAt": "2026-11-20T19:59:11.502Z",
-        "decidedAt": null,
-        "decidedBy": null
+        "decidedAt": "2026-11-22T20:41:02.653Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
       },
       {
         "id": "b0976131-7867-4468-95e2-52e5d67c6a8d",
@@ -7468,11 +7469,11 @@
         "eventId": "5e3f5580-1325-480d-a8f7-06012de00e63",
         "eventTitle": "Fall Crafts Day",
         "amount": 100,
-        "status": "pending",
+        "status": "approved",
         "reason": "",
         "requestedAt": "2026-11-20T20:00:11.862Z",
-        "decidedAt": null,
-        "decidedBy": null
+        "decidedAt": "2026-11-22T20:41:03.610Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
       },
       {
         "id": "882abdb5-9338-4281-a7dc-ad1708ae7826",
@@ -7483,11 +7484,11 @@
         "eventId": "5e3f5580-1325-480d-a8f7-06012de00e63",
         "eventTitle": "Fall Crafts Day",
         "amount": 100,
-        "status": "pending",
+        "status": "approved",
         "reason": "",
         "requestedAt": "2026-11-20T20:01:40.813Z",
-        "decidedAt": null,
-        "decidedBy": null
+        "decidedAt": "2026-11-22T20:41:06.047Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
       },
       {
         "id": "35cf6a0e-d33b-442d-bf76-7d064107354b",
@@ -7498,11 +7499,11 @@
         "eventId": "5e3f5580-1325-480d-a8f7-06012de00e63",
         "eventTitle": "Fall Crafts Day",
         "amount": 100,
-        "status": "pending",
+        "status": "approved",
         "reason": "",
         "requestedAt": "2026-11-20T20:17:01.722Z",
-        "decidedAt": null,
-        "decidedBy": null
+        "decidedAt": "2026-11-22T20:41:06.873Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
       },
       {
         "id": "349d3461-1c71-44bc-8d44-d67a1efdde4e",
@@ -7513,11 +7514,11 @@
         "eventId": "5e3f5580-1325-480d-a8f7-06012de00e63",
         "eventTitle": "Fall Crafts Day",
         "amount": 100,
-        "status": "pending",
+        "status": "approved",
         "reason": "",
         "requestedAt": "2026-11-20T20:51:30.425Z",
-        "decidedAt": null,
-        "decidedBy": null
+        "decidedAt": "2026-11-22T20:41:09.460Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
       },
       {
         "id": "3f7488bb-40bd-4bbb-9224-19a7bf492818",
@@ -7561,14 +7562,261 @@
           "10:30 AM–11:00 AM",
           "11:00 AM–11:30 AM",
           "11:30 AM–12:00 PM",
-          "12:00 PM–12:30 PM"
+          "12:00 PM–12:30 PM",
+          "2:00 PM–2:30 PM",
+          "2:30 PM–3:00 PM"
         ],
         "status": "pending",
         "requestedAt": "2026-11-20T20:53:31.323Z",
         "decidedAt": null,
         "decidedBy": null,
+        "amount": 400,
+        "reason": "Volunteer slots (8): 9:30 AM–12:30 PM, 2:00 PM–3:00 PM"
+      },
+      {
+        "id": "6c816ecc-544a-4083-9426-8d2e1ac2fcf2",
+        "memberId": "6e0c6efe-563b-4ba0-ac1c-7b8e838003fd",
+        "memberName": "Vera Caruso",
+        "memberEmail": "caruso83@rowan.edu",
+        "source": "volunteer",
+        "eventId": "97f7521b-c0b5-45f7-838c-ab920c144deb",
+        "eventTitle": "Carnival Foods Fundraiser",
+        "slotLabels": [
+          "1:00 PM–1:30 PM",
+          "1:30 PM–2:00 PM"
+        ],
+        "status": "pending",
+        "requestedAt": "2026-11-22T23:39:08.393Z",
+        "decidedAt": null,
+        "decidedBy": null,
+        "amount": 100,
+        "reason": "Volunteer slots (2): 1:00 PM–2:00 PM"
+      },
+      {
+        "id": "c8e317c5-ce19-448d-baca-46e806f0a144",
+        "memberId": "6e0c6efe-563b-4ba0-ac1c-7b8e838003fd",
+        "memberName": "Vera Caruso",
+        "memberEmail": "caruso83@rowan.edu",
+        "source": "volunteer-food",
+        "eventId": "474c5fe1-2794-4840-a9a7-d8cd8e6d95b6",
+        "eventTitle": "Holiday Season Bake Sale",
+        "itemCount": 1,
+        "items": "Brownies",
+        "amount": 25,
+        "reason": "Bringing 1 item: Brownies",
+        "status": "pending",
+        "requestedAt": "2026-11-22T23:53:25.527Z",
+        "decidedAt": null,
+        "decidedBy": null
+      },
+      {
+        "id": "6e7cb16e-5172-43b6-8620-42e77b780796",
+        "memberId": "1646ad26-8a70-49cc-b15b-d7f0121bddbc",
+        "memberName": "Jessenia Zavala",
+        "memberEmail": "zavala34@rowan.edu",
+        "source": "manual",
+        "eventId": null,
+        "eventTitle": null,
         "amount": 300,
-        "reason": "Volunteer slots (6): 9:30 AM–12:30 PM"
+        "status": "approved",
+        "reason": "Tenor Bass Festival",
+        "addedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "addedByName": "Sadie Frame",
+        "requestedAt": "2026-11-23T00:21:01.896Z",
+        "decidedAt": "2026-11-23T00:32:10.584Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
+      },
+      {
+        "id": "98e8ad25-bd96-4bac-9256-69f296c9a8db",
+        "memberId": "1646ad26-8a70-49cc-b15b-d7f0121bddbc",
+        "memberName": "Jessenia Zavala",
+        "memberEmail": "zavala34@rowan.edu",
+        "source": "manual",
+        "eventId": null,
+        "eventTitle": null,
+        "amount": 200,
+        "status": "approved",
+        "reason": "Musical Games Day",
+        "addedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "addedByName": "Sadie Frame",
+        "requestedAt": "2026-11-23T00:25:27.562Z",
+        "decidedAt": "2026-11-23T00:32:11.633Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
+      },
+      {
+        "id": "37fbebe1-fe2f-452f-a8e6-49320fc19567",
+        "memberId": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "memberName": "Sadie Frame",
+        "memberEmail": "frames27@rowan.edu",
+        "source": "manual",
+        "eventId": null,
+        "eventTitle": null,
+        "amount": -200,
+        "status": "approved",
+        "reason": "testing",
+        "addedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "addedByName": "Sadie Frame",
+        "requestedAt": "2026-11-23T00:35:05.145Z",
+        "decidedAt": "2026-11-23T00:35:07.731Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
+      },
+      {
+        "id": "cf57a333-5e41-4477-8914-4f5256dd83f6",
+        "memberId": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "memberName": "Sadie Frame",
+        "memberEmail": "frames27@rowan.edu",
+        "source": "manual",
+        "eventId": null,
+        "eventTitle": null,
+        "amount": 200,
+        "status": "approved",
+        "reason": "points back after testing",
+        "addedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "addedByName": "Sadie Frame",
+        "requestedAt": "2026-11-23T00:36:02.377Z",
+        "decidedAt": "2026-11-23T00:36:04.094Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
+      },
+      {
+        "id": "95c00520-366f-4ba1-b782-996d558945fa",
+        "memberId": "cac338f4-b3bf-436d-b7d1-60f6de9edd99",
+        "memberName": "Hanna Shein",
+        "memberEmail": "sheinh29@rowan.edu",
+        "source": "manual",
+        "eventId": null,
+        "eventTitle": null,
+        "amount": -300,
+        "status": "approved",
+        "reason": "SJCDA 26-27 Rehearsal Volunteers",
+        "addedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "addedByName": "Sadie Frame",
+        "requestedAt": "2026-11-23T00:36:25.546Z",
+        "decidedAt": "2026-11-23T00:36:27.866Z",
+        "decidedBy": "b1abc61f-5a55-4aba-a68c-8ae163940362"
+      },
+      {
+        "id": "629d75d0-ab75-456e-8295-442568ce119d",
+        "memberId": "cac338f4-b3bf-436d-b7d1-60f6de9edd99",
+        "memberName": "Hanna Shein",
+        "memberEmail": "sheinh29@rowan.edu",
+        "source": "volunteer-food",
+        "eventId": "474c5fe1-2794-4840-a9a7-d8cd8e6d95b6",
+        "eventTitle": "Holiday Season Bake Sale",
+        "itemCount": 4,
+        "items": "Baked goods",
+        "amount": 100,
+        "reason": "Bringing 4 items: Baked goods",
+        "status": "pending",
+        "requestedAt": "2026-11-24T05:04:00.400Z",
+        "decidedAt": null,
+        "decidedBy": null
+      },
+      {
+        "id": "e8b99302-520b-4c97-aa7a-675109863f67",
+        "memberId": "07ac7238-fca1-41bd-b2ce-d3fbf089970a",
+        "memberName": "Bryan Ruban",
+        "memberEmail": "rubanb22@rowan.edu",
+        "source": "volunteer",
+        "eventId": "97f7521b-c0b5-45f7-838c-ab920c144deb",
+        "eventTitle": "Carnival Foods Fundraiser",
+        "slotLabels": [
+          "10:30 AM–11:00 AM",
+          "11:00 AM–11:30 AM",
+          "11:30 AM–12:00 PM",
+          "12:00 PM–12:30 PM"
+        ],
+        "status": "pending",
+        "requestedAt": "2026-11-24T12:20:05.574Z",
+        "decidedAt": null,
+        "decidedBy": null,
+        "amount": 200,
+        "reason": "Volunteer slots (4): 10:30 AM–12:30 PM"
+      },
+      {
+        "id": "3b80f4b9-b15c-4da9-9b21-7f843b923293",
+        "memberId": "1646ad26-8a70-49cc-b15b-d7f0121bddbc",
+        "memberName": "Jessenia Zavala",
+        "memberEmail": "zavala34@rowan.edu",
+        "source": "volunteer",
+        "eventId": "97f7521b-c0b5-45f7-838c-ab920c144deb",
+        "eventTitle": "Carnival Foods Fundraiser",
+        "slotLabels": [
+          "10:00 AM–10:30 AM",
+          "10:30 AM–11:00 AM"
+        ],
+        "status": "pending",
+        "requestedAt": "2026-11-24T15:09:07.895Z",
+        "decidedAt": null,
+        "decidedBy": null,
+        "amount": 100,
+        "reason": "Volunteer slots (2): 10:00 AM–11:00 AM"
+      },
+      {
+        "id": "68afd765-0132-4e3e-bd5c-29d932a3d1ff",
+        "memberId": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "memberName": "Sadie Frame",
+        "memberEmail": "frames27@rowan.edu",
+        "source": "volunteer",
+        "eventId": "97f7521b-c0b5-45f7-838c-ab920c144deb",
+        "eventTitle": "Carnival Foods Fundraiser",
+        "slotLabels": [
+          "11:00 AM–11:30 AM",
+          "11:30 AM–12:00 PM",
+          "12:00 PM–12:30 PM"
+        ],
+        "status": "pending",
+        "requestedAt": "2026-11-24T16:16:15.949Z",
+        "decidedAt": null,
+        "decidedBy": null,
+        "amount": 150,
+        "reason": "Volunteer slots (3): 11:00 AM–12:30 PM"
+      },
+      {
+        "id": "0b1b83ee-af91-4617-a86c-32b5675bef4f",
+        "memberId": "b1abc61f-5a55-4aba-a68c-8ae163940362",
+        "memberName": "Sadie Frame",
+        "memberEmail": "frames27@rowan.edu",
+        "source": "volunteer-food",
+        "eventId": "97f7521b-c0b5-45f7-838c-ab920c144deb",
+        "eventTitle": "Carnival Foods Fundraiser",
+        "itemCount": 1,
+        "items": "A dozen cupcakes",
+        "amount": 25,
+        "reason": "Bringing 1 item: A dozen cupcakes",
+        "status": "pending",
+        "requestedAt": "2026-11-24T16:17:55.340Z",
+        "decidedAt": null,
+        "decidedBy": null
+      },
+      {
+        "id": "c1c8cd73-594c-4f81-b5d2-a8d42c0f2a92",
+        "memberId": "cac338f4-b3bf-436d-b7d1-60f6de9edd99",
+        "memberName": "Hanna Shein",
+        "memberEmail": "sheinh29@rowan.edu",
+        "source": "event",
+        "eventId": "a4fcfe14-8ca1-46ad-aad0-5fd048adc596",
+        "eventTitle": "Voces & University Chorus Concert",
+        "amount": 100,
+        "status": "pending",
+        "reason": "",
+        "requestedAt": "2026-11-25T01:23:08.171Z",
+        "decidedAt": null,
+        "decidedBy": null
+      },
+      {
+        "id": "c6ad30ec-9875-4472-a47d-d32801459c2d",
+        "memberId": "6b8f500f-6829-437c-a488-9303d5a0487f",
+        "memberName": "Gracie Broglin",
+        "memberEmail": "brogli10@rowan.edu",
+        "source": "event",
+        "eventId": "a4fcfe14-8ca1-46ad-aad0-5fd048adc596",
+        "eventTitle": "Voces & University Chorus Concert",
+        "amount": 100,
+        "status": "pending",
+        "reason": "",
+        "requestedAt": "2026-11-25T01:33:03.644Z",
+        "decidedAt": null,
+        "decidedBy": null
       }
     ],
     "tasks": [
@@ -10043,6 +10291,13 @@
       "VolunteerFullDay": 300,
       "BakeSaleSlot": 50,
       "BakeSaleItem": 25
+    },
+    "pointComments": {
+      "3e6e1aaa-cf1e-47f9-85d6-dc0acf2f11bd": {
+        "text": "Missed 930 slot, picked up pizzas for us!!",
+        "by": "6e7b557f-495d-4f45-afdd-1046438b684f",
+        "at": "2026-11-24T15:31:02.913Z"
+      }
     }
   }
 }
