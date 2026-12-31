@@ -19,6 +19,19 @@ function migrateContent(content) {
       }
     }
   }
+  // One-time insert of the Jurgens PD slideshow. Flagged so deleting it in
+  // the portal sticks.
+  if (!content._jurgensSlidesAdded) {
+    content.resources.pd = content.resources.pd || [];
+    content.resources.pd.push({
+      id: randomUUID(),
+      title: 'Elementary Singers with Ally Jurgens (PD Slideshow, November 2026)',
+      url: 'https://canva.link/y4r4i3bwh41by94',
+      note: '',
+    });
+    content._jurgensSlidesAdded = true;
+    changed = true;
+  }
   return changed;
 }
 
